@@ -1,6 +1,6 @@
 # Financial-Demographic-Strategist — Running State Log
 
-Last Execution: 2026-11-28 18:41 UTC
+Last Execution: 2026-11-29 19:01 UTC
 
 ## Active Ingestion Vectors
 - [x] StatCan Table 38-10-0238: Household credit-market debt to disposable income → 176.37% @ 2026-04-01
@@ -20,14 +20,14 @@ Last Execution: 2026-11-28 18:41 UTC
 
 ## Freshness SLA
 - Within SLA: **7/8** series inside one release cycle of their source. ⚠️ STALE: mtg5 — a newer release may be available.
-- [x] debt (quarterly): 241d old · SLA 280d
-- [x] credit (quarterly): 241d old · SLA 280d
-- [x] cpi (monthly): 58d old · SLA 95d
-- [x] rent2br (annual (CMHC RMS)): 696d old · SLA 730d
-- [x] vacancy (annual (CMHC RMS)): 696d old · SLA 730d
-- [x] policy (as-announced): 18d old · SLA 120d
-- [x] prime (as-announced): 87d old · SLA 120d
-- ⚠️ mtg5 (weekly): 87d old · SLA 45d — STALE, check for a newer release
+- [x] debt (quarterly): 242d old · SLA 280d
+- [x] credit (quarterly): 242d old · SLA 280d
+- [x] cpi (monthly): 59d old · SLA 95d
+- [x] rent2br (annual (CMHC RMS)): 697d old · SLA 730d
+- [x] vacancy (annual (CMHC RMS)): 697d old · SLA 730d
+- [x] policy (as-announced): 19d old · SLA 120d
+- [x] prime (as-announced): 88d old · SLA 120d
+- ⚠️ mtg5 (weekly): 88d old · SLA 45d — STALE, check for a newer release
 
 ## Immediate Backlog Priority
 - Cross-reference Gen Z digital-payment behaviours with credit-union membership data in British Columbia.
