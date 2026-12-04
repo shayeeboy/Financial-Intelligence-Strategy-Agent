@@ -7,8 +7,8 @@
     "geography": "ON — Toronto CMA",
     "cma": "Toronto"
   },
-  "runAt": "2026-12-03T13:07:32.537Z",
-  "lastUpdated": "2026-12-03T13:07:32.537Z",
+  "runAt": "2026-12-04T19:37:06.287Z",
+  "lastUpdated": "2026-12-04T19:37:06.287Z",
   "provenance": "live: Statistics Canada WDS · CMHC (via StatCan) · Bank of Canada Valet — from committed provenance snapshot",
   "indicators": [
     {
@@ -19,7 +19,7 @@
       "source": "Statistics Canada — Web Data Service (WDS)",
       "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=38100238",
       "refPeriod": "2026-04-01",
-      "retrievedAt": "2026-12-03T13:07:32.321Z",
+      "retrievedAt": "2026-12-04T19:37:04.769Z",
       "nPeriods": 16,
       "trend": [
         {
@@ -69,7 +69,7 @@
       "source": "Statistics Canada — Web Data Service (WDS)",
       "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=38100238",
       "refPeriod": "2026-04-01",
-      "retrievedAt": "2026-12-03T13:07:32.282Z",
+      "retrievedAt": "2026-12-04T19:37:04.270Z",
       "nPeriods": 16,
       "trend": [
         {
@@ -119,7 +119,7 @@
       "source": "Statistics Canada — Web Data Service (WDS)",
       "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=18100004",
       "refPeriod": "2026-10-01",
-      "retrievedAt": "2026-12-03T13:07:32.312Z",
+      "retrievedAt": "2026-12-04T19:37:05.437Z",
       "nPeriods": 40,
       "trend": [
         {
@@ -169,7 +169,7 @@
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
       "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=34100133",
       "refPeriod": "2025-01-01",
-      "retrievedAt": "2026-12-03T13:07:32.487Z",
+      "retrievedAt": "2026-12-04T19:37:04.843Z",
       "nPeriods": null,
       "trend": [
         {
@@ -211,7 +211,7 @@
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
       "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=34100127",
       "refPeriod": "2025-01-01",
-      "retrievedAt": "2026-12-03T13:07:32.537Z",
+      "retrievedAt": "2026-12-04T19:37:04.848Z",
       "nPeriods": null,
       "trend": [
         {
@@ -252,18 +252,10 @@
       "unit": "%",
       "source": "Bank of Canada — Valet API",
       "sourceUrl": "",
-      "refPeriod": "2026-11-13",
-      "retrievedAt": "2026-12-03T13:07:32.188Z",
+      "refPeriod": "2026-11-17",
+      "retrievedAt": "2026-12-04T19:37:06.287Z",
       "nPeriods": null,
       "trend": [
-        {
-          "period": "2026-11-20",
-          "value": 2.5
-        },
-        {
-          "period": "2026-11-23",
-          "value": 2.5
-        },
         {
           "period": "2026-11-24",
           "value": 2.5
@@ -287,6 +279,14 @@
         {
           "period": "2026-12-01",
           "value": 2.5
+        },
+        {
+          "period": "2026-12-02",
+          "value": 2.5
+        },
+        {
+          "period": "2026-12-03",
+          "value": 2.5
         }
       ],
       "delta": {
@@ -302,14 +302,10 @@
       "unit": "%",
       "source": "Bank of Canada — Valet API",
       "sourceUrl": "",
-      "refPeriod": "2026-09-02",
-      "retrievedAt": "2026-12-03T13:07:32.350Z",
+      "refPeriod": "2026-09-09",
+      "retrievedAt": "2026-12-04T19:37:04.757Z",
       "nPeriods": null,
       "trend": [
-        {
-          "period": "2026-10-07",
-          "value": 4.45
-        },
         {
           "period": "2026-10-14",
           "value": 4.45
@@ -337,13 +333,17 @@
         {
           "period": "2026-11-25",
           "value": 4.7
+        },
+        {
+          "period": "2026-12-02",
+          "value": 4.45
         }
       ],
       "delta": {
-        "direction": "flat",
-        "pct": 0
+        "direction": "down",
+        "pct": -5.319148936170213
       },
-      "sparkline": "▁▁▁▁▁▁▁▁▁████"
+      "sparkline": "▁▁▁▁▁▁▁▁████▁"
     },
     {
       "key": "mtg5",
@@ -353,7 +353,7 @@
       "source": "Bank of Canada — Valet API",
       "sourceUrl": "",
       "refPeriod": "2026-09-09",
-      "retrievedAt": "2026-12-03T13:07:32.304Z",
+      "retrievedAt": "2026-12-04T19:37:04.362Z",
       "nPeriods": null,
       "trend": [
         {
@@ -399,9 +399,9 @@
   "observability": {
     "sourceCount": 3,
     "indicatorCount": 8,
-    "dataRetrievedAt": "2026-12-03T13:07:32.537Z",
+    "dataRetrievedAt": "2026-12-04T19:37:06.287Z",
     "sourceDataAsOf": "2025-01-01",
-    "sourceDataLagDays": 701,
+    "sourceDataLagDays": 702,
     "historyPeriods": 40,
     "seriesWithinSla": 7,
     "seriesTracked": 8,
@@ -425,7 +425,7 @@
     },
     {
       "step": "Data vintage",
-      "rationale": "Live pull from StatCan / CMHC / Bank of Canada; snapshot 2026-12-03T13:07:32.537Z."
+      "rationale": "Live pull from StatCan / CMHC / Bank of Canada; snapshot 2026-12-04T19:37:06.287Z."
     }
   ],
   "briefUrl": "https://github.com/shayeeboy/Financial-Intelligence-Strategy-Agent/blob/main/data/briefs/gta_newcomer_credit_opportunity.md"
