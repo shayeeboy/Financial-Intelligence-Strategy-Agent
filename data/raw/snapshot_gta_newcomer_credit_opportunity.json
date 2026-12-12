@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T04:10:59.803Z",
+  "run_at": "2026-12-12T03:58:08.734Z",
   "target": {
     "filename": "gta_newcomer_credit_opportunity.md",
     "demographic": "Newcomers to Canada (0–5 yrs), Greater Toronto Area",
@@ -17,94 +17,94 @@
       "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=38100238",
       "vector_id": 1038036698,
       "latest": {
-        "ref_period": "2026-04-01",
-        "value": 176.37,
-        "release_time": "2026-09-11T08:30"
+        "ref_period": "2026-07-01",
+        "value": 177.16,
+        "release_time": "2026-12-11T08:30"
       },
       "trend": [
         {
-          "ref_period": "2022-07-01",
-          "value": 188.22,
-          "release_time": "2026-03-16T08:30"
-        },
-        {
           "ref_period": "2022-10-01",
-          "value": 183.86,
-          "release_time": "2026-03-16T08:30"
+          "value": 183.87,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-01-01",
-          "value": 186.13,
-          "release_time": "2026-03-16T08:30"
+          "value": 186.9,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-04-01",
-          "value": 183.81,
-          "release_time": "2026-03-16T08:30"
+          "value": 184.9,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-07-01",
-          "value": 180.69,
-          "release_time": "2026-03-16T08:30"
+          "value": 181.98,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-10-01",
-          "value": 179.93,
-          "release_time": "2026-03-16T08:30"
+          "value": 181.75,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-01-01",
-          "value": 179.66,
-          "release_time": "2026-03-16T08:30"
+          "value": 181.02,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-04-01",
-          "value": 176.77,
-          "release_time": "2026-03-16T08:30"
+          "value": 178.02,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-07-01",
-          "value": 174.13,
-          "release_time": "2026-03-16T08:30"
+          "value": 175.89,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-10-01",
-          "value": 174.78,
-          "release_time": "2026-03-16T08:30"
+          "value": 176.44,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-01-01",
-          "value": 175.35,
-          "release_time": "2026-06-12T08:30"
+          "value": 176.07,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-04-01",
-          "value": 177.34,
-          "release_time": "2026-06-12T08:30"
+          "value": 177.62,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-07-01",
-          "value": 177.95,
-          "release_time": "2026-06-12T08:30"
+          "value": 177.92,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-10-01",
-          "value": 178.69,
-          "release_time": "2026-06-12T08:30"
+          "value": 177.97,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2026-01-01",
-          "value": 178.55,
-          "release_time": "2026-09-11T08:30"
+          "value": 178.65,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2026-04-01",
-          "value": 176.37,
-          "release_time": "2026-09-11T08:30"
+          "value": 176.17,
+          "release_time": "2026-12-11T08:30"
+        },
+        {
+          "ref_period": "2026-07-01",
+          "value": 177.16,
+          "release_time": "2026-12-11T08:30"
         }
       ],
       "n_periods": 16,
-      "retrieved_at": "2026-12-11T04:10:59.689Z"
+      "retrieved_at": "2026-12-12T03:58:08.541Z"
     },
     "credit": {
       "source": "Statistics Canada — Web Data Service (WDS)",
@@ -115,94 +115,94 @@
       "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=38100238",
       "vector_id": 1038036699,
       "latest": {
-        "ref_period": "2026-04-01",
-        "value": 168.02,
-        "release_time": "2026-09-11T08:30"
+        "ref_period": "2026-07-01",
+        "value": 168.82,
+        "release_time": "2026-12-11T08:30"
       },
       "trend": [
         {
-          "ref_period": "2022-07-01",
-          "value": 179.56,
-          "release_time": "2026-03-16T08:30"
-        },
-        {
           "ref_period": "2022-10-01",
-          "value": 175.36,
-          "release_time": "2026-03-16T08:30"
+          "value": 175.42,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-01-01",
-          "value": 177.61,
-          "release_time": "2026-03-16T08:30"
+          "value": 178.42,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-04-01",
-          "value": 175.41,
-          "release_time": "2026-03-16T08:30"
+          "value": 176.53,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-07-01",
-          "value": 172.44,
-          "release_time": "2026-03-16T08:30"
+          "value": 173.75,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2023-10-01",
-          "value": 171.76,
-          "release_time": "2026-03-16T08:30"
+          "value": 173.56,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-01-01",
-          "value": 171.42,
-          "release_time": "2026-03-16T08:30"
+          "value": 172.82,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-04-01",
-          "value": 168.61,
-          "release_time": "2026-03-16T08:30"
+          "value": 169.89,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-07-01",
-          "value": 166.04,
-          "release_time": "2026-03-16T08:30"
+          "value": 167.82,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2024-10-01",
-          "value": 166.61,
-          "release_time": "2026-03-16T08:30"
+          "value": 168.28,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-01-01",
-          "value": 167.25,
-          "release_time": "2026-06-12T08:30"
+          "value": 168,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-04-01",
-          "value": 169.24,
-          "release_time": "2026-06-12T08:30"
+          "value": 169.56,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-07-01",
-          "value": 169.79,
-          "release_time": "2026-06-12T08:30"
+          "value": 169.82,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2025-10-01",
-          "value": 170.51,
-          "release_time": "2026-06-12T08:30"
+          "value": 169.86,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2026-01-01",
-          "value": 170.18,
-          "release_time": "2026-09-11T08:30"
+          "value": 170.34,
+          "release_time": "2026-12-11T08:30"
         },
         {
           "ref_period": "2026-04-01",
-          "value": 168.02,
-          "release_time": "2026-09-11T08:30"
+          "value": 167.92,
+          "release_time": "2026-12-11T08:30"
+        },
+        {
+          "ref_period": "2026-07-01",
+          "value": 168.82,
+          "release_time": "2026-12-11T08:30"
         }
       ],
       "n_periods": 16,
-      "retrieved_at": "2026-12-11T04:10:59.689Z"
+      "retrieved_at": "2026-12-12T03:58:08.459Z"
     },
     "cpi": {
       "source": "Statistics Canada — Web Data Service (WDS)",
@@ -420,7 +420,7 @@
         }
       ],
       "n_periods": 40,
-      "retrieved_at": "2026-12-11T04:10:59.662Z"
+      "retrieved_at": "2026-12-12T03:58:08.515Z"
     },
     "rent2br": {
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
@@ -484,7 +484,7 @@
           "release_time": "2025-12-17T08:30"
         }
       ],
-      "retrieved_at": "2026-12-11T04:10:59.803Z"
+      "retrieved_at": "2026-12-12T03:58:08.694Z"
     },
     "vacancy": {
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
@@ -540,7 +540,7 @@
           "release_time": "2025-12-17T08:30"
         }
       ],
-      "retrieved_at": "2026-12-11T04:10:59.772Z"
+      "retrieved_at": "2026-12-12T03:58:08.733Z"
     },
     "policy": {
       "source": "Bank of Canada — Valet API",
@@ -548,10 +548,14 @@
       "label": "Target for the overnight rate (%)",
       "url": "https://www.bankofcanada.ca/valet/observations/V39079",
       "latest": {
-        "date": "2026-11-23",
+        "date": "2026-11-24",
         "value": 2.5
       },
       "observations": [
+        {
+          "date": "2026-12-10",
+          "value": 2.75
+        },
         {
           "date": "2026-12-09",
           "value": 2.5
@@ -599,13 +603,9 @@
         {
           "date": "2026-11-24",
           "value": 2.5
-        },
-        {
-          "date": "2026-11-23",
-          "value": 2.5
         }
       ],
-      "retrieved_at": "2026-12-11T04:10:59.617Z"
+      "retrieved_at": "2026-12-12T03:58:08.321Z"
     },
     "prime": {
       "source": "Bank of Canada — Valet API",
@@ -670,7 +670,7 @@
           "value": 4.45
         }
       ],
-      "retrieved_at": "2026-12-11T04:10:59.525Z"
+      "retrieved_at": "2026-12-12T03:58:08.414Z"
     },
     "mtg5": {
       "source": "Bank of Canada — Valet API",
@@ -735,7 +735,7 @@
           "value": 6.09
         }
       ],
-      "retrieved_at": "2026-12-11T04:10:59.608Z"
+      "retrieved_at": "2026-12-12T03:58:08.349Z"
     }
   }
 }
