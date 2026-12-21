@@ -1,13 +1,13 @@
 # Financial-Demographic-Strategist — Running State Log
 
-Last Execution: 2026-12-20 15:57 UTC
+Last Execution: 2026-12-21 20:04 UTC
 
 ## Active Ingestion Vectors
 - [x] StatCan Table 38-10-0238: Household credit-market debt to disposable income → 177.16% @ 2026-07-01
 - [x] StatCan Table 18-10-0004: CPI all-items → 169.3 @ 2026-11-01
-- [x] CMHC Table 34-10-0133 (via StatCan): Toronto avg 2BR rent → $2,045 @ 2025-01-01
-- [x] CMHC Table 34-10-0127 (via StatCan): Toronto vacancy → 3.00% @ 2025-01-01
-- [x] Bank of Canada Valet: overnight target → 2.50% @ 2026-12-01
+- [x] CMHC Table 34-10-0133 (via StatCan): Toronto avg 2BR rent → $2,044 @ 2026-01-01
+- [x] CMHC Table 34-10-0127 (via StatCan): Toronto vacancy → 3.50% @ 2026-01-01
+- [x] Bank of Canada Valet: overnight target → 2.50% @ 2026-12-02
 
 ## Strategy Briefs Generated
 - /data/briefs/gta_newcomer_credit_opportunity.md (Product: Newcomer Credit & Daily Banking) — Confidence: High
@@ -20,14 +20,14 @@ Last Execution: 2026-12-20 15:57 UTC
 
 ## Freshness SLA
 - Within SLA: **7/8** series inside one release cycle of their source. ⚠️ STALE: mtg5 — a newer release may be available.
-- [x] debt (quarterly): 172d old · SLA 280d
-- [x] credit (quarterly): 172d old · SLA 280d
-- [x] cpi (monthly): 49d old · SLA 95d
-- [x] rent2br (annual (CMHC RMS)): 718d old · SLA 730d
-- [x] vacancy (annual (CMHC RMS)): 718d old · SLA 730d
+- [x] debt (quarterly): 173d old · SLA 280d
+- [x] credit (quarterly): 173d old · SLA 280d
+- [x] cpi (monthly): 50d old · SLA 95d
+- [x] rent2br (annual (CMHC RMS)): 354d old · SLA 730d
+- [x] vacancy (annual (CMHC RMS)): 354d old · SLA 730d
 - [x] policy (as-announced): 19d old · SLA 120d
-- [x] prime (as-announced): 88d old · SLA 120d
-- ⚠️ mtg5 (weekly): 88d old · SLA 45d — STALE, check for a newer release
+- [x] prime (as-announced): 89d old · SLA 120d
+- ⚠️ mtg5 (weekly): 89d old · SLA 45d — STALE, check for a newer release
 
 ## Immediate Backlog Priority
 - Cross-reference Gen Z digital-payment behaviours with credit-union membership data in British Columbia.
