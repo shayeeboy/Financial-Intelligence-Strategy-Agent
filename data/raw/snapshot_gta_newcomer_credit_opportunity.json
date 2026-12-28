@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T17:16:35.333Z",
+  "run_at": "2026-12-28T21:22:29.254Z",
   "target": {
     "filename": "gta_newcomer_credit_opportunity.md",
     "demographic": "Newcomers to Canada (0–5 yrs), Greater Toronto Area",
@@ -104,7 +104,7 @@
         }
       ],
       "n_periods": 16,
-      "retrieved_at": "2026-12-27T17:16:35.186Z"
+      "retrieved_at": "2026-12-28T21:22:29.097Z"
     },
     "credit": {
       "source": "Statistics Canada — Web Data Service (WDS)",
@@ -202,7 +202,7 @@
         }
       ],
       "n_periods": 16,
-      "retrieved_at": "2026-12-27T17:16:35.090Z"
+      "retrieved_at": "2026-12-28T21:22:29.040Z"
     },
     "cpi": {
       "source": "Statistics Canada — Web Data Service (WDS)",
@@ -420,7 +420,7 @@
         }
       ],
       "n_periods": 40,
-      "retrieved_at": "2026-12-27T17:16:35.139Z"
+      "retrieved_at": "2026-12-28T21:22:29.081Z"
     },
     "rent2br": {
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
@@ -484,7 +484,7 @@
           "release_time": "2026-12-21T08:30"
         }
       ],
-      "retrieved_at": "2026-12-27T17:16:35.333Z"
+      "retrieved_at": "2026-12-28T21:22:29.251Z"
     },
     "vacancy": {
       "source": "CMHC Rental Market Survey (via Statistics Canada WDS)",
@@ -540,7 +540,7 @@
           "release_time": "2026-12-21T08:30"
         }
       ],
-      "retrieved_at": "2026-12-27T17:16:35.316Z"
+      "retrieved_at": "2026-12-28T21:22:29.254Z"
     },
     "policy": {
       "source": "Bank of Canada — Valet API",
@@ -605,7 +605,7 @@
           "value": 2.5
         }
       ],
-      "retrieved_at": "2026-12-27T17:16:34.669Z"
+      "retrieved_at": "2026-12-28T21:22:28.629Z"
     },
     "prime": {
       "source": "Bank of Canada — Valet API",
@@ -670,7 +670,7 @@
           "value": 4.45
         }
       ],
-      "retrieved_at": "2026-12-27T17:16:35.066Z"
+      "retrieved_at": "2026-12-28T21:22:29.019Z"
     },
     "mtg5": {
       "source": "Bank of Canada — Valet API",
@@ -735,7 +735,7 @@
           "value": 6.09
         }
       ],
-      "retrieved_at": "2026-12-27T17:16:35.136Z"
+      "retrieved_at": "2026-12-28T21:22:29.138Z"
     }
   }
 }
