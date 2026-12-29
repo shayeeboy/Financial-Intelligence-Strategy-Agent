@@ -1,6 +1,6 @@
 # Financial-Intelligence-Strategy-Agent
 
-An autonomous business-intelligence agent that turns **Canadian public demographic and
+A rule-based business-intelligence agent that turns **Canadian public demographic and
 housing data** into executive **retail-banking strategy briefs**. It pulls live figures
 from Statistics Canada, CMHC, and the Bank of Canada, then synthesizes them into a
 structured brief that maps demographic and cost-of-living realities to specific banking
@@ -77,7 +77,7 @@ segment and city, and gets a defensible, sourced brief in seconds, no install. (
 larger workflow. (3) A **developer/analyst** running the CLI headless in a pipeline. The
 brief is written for a business reader; the tools are built for a technical one.
 
-**Objective.** Build a production-shaped autonomous-agent pattern — **live tool-use over
+**Objective.** Build a production-shaped, rule-based agent pattern — **live tool-use over
 real public APIs → structured synthesis → cited, guard-railed output** — on a genuine,
 non-trivial domain (Canadian consumer banking strategy), and make it **self-serve**: any
 of 13 cities × 7 demographics × 6 product lines generates a complete brief with no

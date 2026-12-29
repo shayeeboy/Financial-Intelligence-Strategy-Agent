@@ -1,7 +1,7 @@
 {
   "name": "financial-intelligence-strategy-agent",
   "version": "0.1.0",
-  "description": "Autonomous BI agent for Canadian demographic shifts & consumer banking strategy. Live adapters for Statistics Canada (WDS), CMHC (via StatCan), and Bank of Canada (Valet).",
+  "description": "Rule-based BI agent for Canadian demographic shifts & consumer banking strategy. Live adapters for Statistics Canada (WDS), CMHC (via StatCan), and Bank of Canada (Valet).",
   "type": "module",
   "bin": {
     "fisa-mcp": "src/mcp/server.js"
